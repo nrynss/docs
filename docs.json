@@ -66,6 +66,14 @@
             ]
           }
         ]
+      },
+      {
+        "tab": "Full API",
+        "openapi": "api-reference/openapiv3.json"
+      },
+      {
+        "tab": "top API",
+        "openapi": "api-reference/top-api.openapi3.json"
       }
     ],
     "global": {
